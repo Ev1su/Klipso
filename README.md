@@ -1,2 +1,0 @@
-# Klipso
-No bio yet.
